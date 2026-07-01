@@ -54,6 +54,13 @@ a:hover {
   line-height: 1.65;
 }
 
+.profile-name {
+  margin-bottom: 0.25rem;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
 .profile-summary strong {
   display: inline-block;
   margin-bottom: 0.25rem;
