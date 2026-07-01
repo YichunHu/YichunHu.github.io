@@ -1,0 +1,72 @@
+[
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "I am an assistant professor in Operations, Technology, and Information Management at Johnson Graduate School of Management at Cornell University. I obtained my Ph.D in Operations Research from Cornell ORIE, advised by Professor Nathan Kallus at Cornell Tech. Prior to that, I obtained my B.S. in Mathematics and Applied Mathematics and B.A. in Economics from Peking University.\nMy research lies at the intersection of artificial intelligence, stochastic optimization, and statistics. I study data-driven decision-making under uncertainty, with a focus on understanding when and how we can design efficient and reliable algorithms. My work is motivated by real-world applications in online platforms, revenue management, and large language models."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Yichun Hu 胡逸纯",
+    "section": "",
+    "text": "Assistant Professor\nJohnson Graduate School of Management, Cornell University\nyh767@cornell.edu\n\nTwitter | Google Scholar | LinkedIn | CV"
+  },
+  {
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
+    "title": "Yichun Hu 胡逸纯",
+    "section": "About Me",
+    "text": "About Me\nI am an assistant professor in Operations, Technology, and Information Management at Johnson Graduate School of Management at Cornell University. I obtained my Ph.D in Operations Research from Cornell ORIE, advised by Professor Nathan Kallus at Cornell Tech. Prior to that, I obtained my B.S. in Mathematics and Applied Mathematics and B.A. in Economics from Peking University.\nMy research lies at the intersection of artificial intelligence, stochastic optimization, and statistics. I study data-driven decision-making under uncertainty, with a focus on understanding when and how we can design efficient and reliable algorithms. My work is motivated by real-world applications in online platforms, revenue management, and large language models."
+  },
+  {
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Teaching",
+    "section": "",
+    "text": "NCC 5010: Data Analytics and Modeling\nCornell University, Spring 2024-2026\nAEM 3100: Business Statistics\nCornell University, Spring 2025\n\n\n\n\n\nORIE 5751: Learning, Inference, and Decision Making from Data\nCornell University, Spring 2023\nCS 5785: Applied Machine Learning\nCornell University, Fall 2019\nORIE 4360: A Mathematical Examination of Fair Representation\nCornell University, Fall 2018\nORIE 3510: Introduction to Engineering Stochastic Processes I\nCornell University, Spring 2018\nORIE 5600: Financial Engineering with Stochastic Calculus I\nCornell University, Fall 2017"
+  },
+  {
+    "objectID": "teaching.html#teaching",
+    "href": "teaching.html#teaching",
+    "title": "Teaching",
+    "section": "",
+    "text": "NCC 5010: Data Analytics and Modeling\nCornell University, Spring 2024-2026\nAEM 3100: Business Statistics\nCornell University, Spring 2025\n\n\n\n\n\nORIE 5751: Learning, Inference, and Decision Making from Data\nCornell University, Spring 2023\nCS 5785: Applied Machine Learning\nCornell University, Fall 2019\nORIE 4360: A Mathematical Examination of Fair Representation\nCornell University, Fall 2018\nORIE 3510: Introduction to Engineering Stochastic Processes I\nCornell University, Spring 2018\nORIE 5600: Financial Engineering with Stochastic Calculus I\nCornell University, Fall 2017"
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "Y. Duan, Y. Hu, J. Jiang. Ask, Clarify, Optimize: Human-LLM Agent Collaboration for Smarter Inventory Control.\n\nSubmitted.\n\nC. Hssaine, Y. Hu, C. Pike-Burke. Learning Fair And Effective Points-Based Rewards Programs.\n\nMajor Revision at Operations Research.\nPreliminary version: EC, 2025.\n\nY. Hu, N. Kallus, X. Mao, Y. Wu. Contextual Linear Optimization under Partial Feedback.\n\nMajor Revision at Management Science.\nPreliminary version: Contextual Linear Optimization with Bandit Feedback, NeurIPS, 2024.\n\nY. Hu, N. Kallus. DTR Bandit: Learning to Make Response-Adaptive Decisions with Low Regret.\n\nUnder Revision.\n\n\n\n\n\n\nY. Hu, N. Kallus, M. Uehara (2025). Fast Rates for the Regret of Offline Reinforcement Learning.\n\nMathematics of Operations Research 50(1):633-655.\nPreliminary version: COLT, 2021.\nRecorded talks: RL Theory Seminar [60-min video], COLT [18-min video]\n\nY. Hu, N. Kallus, X. Mao (2022). Smooth Contextual Bandits: Bridging the Parametric and Non-differentiable Regret Regimes.\n\nOperations Research 70(6):3261-3281.\nFinalist, INFORMS Applied Probability Society Best Student Paper Competition, 2020.\nPreliminary version: COLT, 2020.\nRecorded talk: COLT [15-min video]\n\nY. Hu, N. Kallus, X. Mao (2022). Fast Rates for Contextual Linear Optimization.\n\nManagement Science 68(6):4236-4245.\n\nM. Garrard, H. Wang, B. Letham, Z. Wang, Y. Huang, Y. Hu, C. Zhou, N. Zhou, E. Bakshy (2021). Practical Policy Optimization with Personalized Experimentation.\n\nNeurIPS Workshop on Causal Inference Challenges in Sequential Decision Making: Bridging Theory and Practice."
+  },
+  {
+    "objectID": "research.html#papers",
+    "href": "research.html#papers",
+    "title": "Research",
+    "section": "",
+    "text": "Y. Duan, Y. Hu, J. Jiang. Ask, Clarify, Optimize: Human-LLM Agent Collaboration for Smarter Inventory Control.\n\nSubmitted.\n\nC. Hssaine, Y. Hu, C. Pike-Burke. Learning Fair And Effective Points-Based Rewards Programs.\n\nMajor Revision at Operations Research.\nPreliminary version: EC, 2025.\n\nY. Hu, N. Kallus, X. Mao, Y. Wu. Contextual Linear Optimization under Partial Feedback.\n\nMajor Revision at Management Science.\nPreliminary version: Contextual Linear Optimization with Bandit Feedback, NeurIPS, 2024.\n\nY. Hu, N. Kallus. DTR Bandit: Learning to Make Response-Adaptive Decisions with Low Regret.\n\nUnder Revision.\n\n\n\n\n\n\nY. Hu, N. Kallus, M. Uehara (2025). Fast Rates for the Regret of Offline Reinforcement Learning.\n\nMathematics of Operations Research 50(1):633-655.\nPreliminary version: COLT, 2021.\nRecorded talks: RL Theory Seminar [60-min video], COLT [18-min video]\n\nY. Hu, N. Kallus, X. Mao (2022). Smooth Contextual Bandits: Bridging the Parametric and Non-differentiable Regret Regimes.\n\nOperations Research 70(6):3261-3281.\nFinalist, INFORMS Applied Probability Society Best Student Paper Competition, 2020.\nPreliminary version: COLT, 2020.\nRecorded talk: COLT [15-min video]\n\nY. Hu, N. Kallus, X. Mao (2022). Fast Rates for Contextual Linear Optimization.\n\nManagement Science 68(6):4236-4245.\n\nM. Garrard, H. Wang, B. Letham, Z. Wang, Y. Huang, Y. Hu, C. Zhou, N. Zhou, E. Bakshy (2021). Practical Policy Optimization with Personalized Experimentation.\n\nNeurIPS Workshop on Causal Inference Challenges in Sequential Decision Making: Bridging Theory and Practice."
+  },
+  {
+    "objectID": "miscellaneous.html",
+    "href": "miscellaneous.html",
+    "title": "Miscellaneous",
+    "section": "",
+    "text": "Facebook (Meta), Research Engineer Intern, Adaptive Experimentation\nMenlo Park, CA (Remote), May 2021-August 2021\nWorked on multi-objective adaptive experimentation algorithms.\nGoogle, Data Scientist Intern, Google Play\nMountain View, CA (Remote), May 2020-August 2020\nWorked on causal methods to analyze the impact of app usage on the retention rate of Google Play Pass."
+  },
+  {
+    "objectID": "miscellaneous.html#industry-experience",
+    "href": "miscellaneous.html#industry-experience",
+    "title": "Miscellaneous",
+    "section": "",
+    "text": "Facebook (Meta), Research Engineer Intern, Adaptive Experimentation\nMenlo Park, CA (Remote), May 2021-August 2021\nWorked on multi-objective adaptive experimentation algorithms.\nGoogle, Data Scientist Intern, Google Play\nMountain View, CA (Remote), May 2020-August 2020\nWorked on causal methods to analyze the impact of app usage on the retention rate of Google Play Pass."
+  },
+  {
+    "objectID": "miscellaneous.html#more-about-me",
+    "href": "miscellaneous.html#more-about-me",
+    "title": "Miscellaneous",
+    "section": "More About Me",
+    "text": "More About Me\n\nI read a lot in my spare time. Literature, mostly.\nBesides reading, I go to concerts/musicals/museums, explore great restaurants in NYC and around the world (100+ Michelin stars collected!), and watch European football.\nI collect free postcards from random places, write random things on them, and send them to random people. Leave me your address if you’d like one!\nI don’t own pets, but I follow many cute animal accounts on the internet.\nOccasionally write fan fiction for certain Japanese anime."
+  }
+]
