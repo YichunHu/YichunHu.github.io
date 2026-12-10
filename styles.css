@@ -130,3 +130,12 @@ main.content ul ul {
     width: min(72vw, 210px);
   }
 }
+
+/* Keep the collapsed site menu focused on internal navigation. */
+@media (max-width: 991.98px) {
+  #navbarCollapse .navbar-nav.ms-auto > .nav-item:has(> a[href^="https://scholar.google.com/"]),
+  #navbarCollapse .navbar-nav.ms-auto > .nav-item:has(> a[href^="https://www.linkedin.com/"]),
+  #navbarCollapse .navbar-nav.ms-auto > .nav-item:has(> a[href="./uploads/resume.pdf"]) {
+    display: none;
+  }
+}
